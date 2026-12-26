@@ -1,11 +1,6 @@
----
-outdated_translation: true
-outdated_since: e7163973aa4c854dcc0455e3f696b608bf0852f7
----
-
 # Báo cáo lạm dụng
 
-## Tôi không biết liệu mình có nên báo cáo điều này hay không
+## Tôi không biết liệu mình có nên báo cáo điều này hay không {id=reportworthiness}
 
 Nếu bạn vẫn đang băn khoăn thì tốt nhất là nên báo cáo.
 
@@ -15,39 +10,47 @@ Chúng tôi không khoan nhượng đối với bất kỳ hình thức chú ý 
 
 Địa chỉ email lạm dụng chỉ có thể được xem bởi [peppy](https://osu.ppy.sh/users/2)(người tạo ra trò chơi).
 
-Mọi báo cáo bạn gửi đến [abuse@ppy.sh](mailto:abuse@ppy.sh) sẽ không được chia sẻ với bất kỳ ai khác ngoài anh ấy.
+Mọi báo cáo bạn gửi đến [abuse@ppy.sh](mailto:abuse@ppy.sh) sẽ không được chia sẻ với bất kỳ ai khác ngoài ông ấy.
+
+Trên osu! không có "thời hiệu khởi kiện" đối với hành vi lạm dụng — đừng ngần ngại báo cáo những hành vi như thế cho dù nó đã xảy ra từ lâu.  
 
 ## Ai đó đã có những hành vi hoặc lời nói khiếm nhã mang tính quấy rối tình dục đối với tôi!
 
 Cuộn qua các tiêu đề phụ bên dưới để tìm hiểu phải làm gì, tùy thuộc vào chỗ mà tất cả các sự việc này đã xảy ra.
 
-### Trong phần trò chuyện của trò chơi
+### Trong phần trò chuyện của trò chơi {id=chat}
 
-Ngay lập tức chặn người dùng bằng cách nhấn chuột phải vào tên người dùng của họ và chọn `bỏ qua người dùng`
+Ngay lập tức chặn người dùng bằng cách nhấn chuột phải hoặc bấm giữ vào tên người dùng của họ và chọn `bỏ qua người dùng` trong osu!(stable) hay nút chặn trong osu!(lazer).
 
-Bạn cũng nên báo cáo họ ngay lập tức bằng cách nhấp vào nút `báo cáo người dùng` và điền vào ô thông tin.
+Bạn cũng nên báo cáo họ ngay lập tức bằng cách nhấp vào nút `Báo cáo người dùng...` hoặc `Báo cáo` và điền vào ô thông tin.
 
-Bạn cũng có thể báo cáo người dùng bằng cách nhập `!report <người đó> <vấn đề>`, trong đó chỗ `<người đó>` là tên người dùng của người đang gây rắc rối cho bạn và `<vấn đề>` để ghi giải thích một cách ngắn gọn vấn đề của bạn. Nếu có khoảng trắng trong tên của người dùng đó, vui lòng thay thế chúng bằng dấu gạch dưới (`_`).
+**Ngoại trừ bạn đang sử dụng osu!(lazer)**, bạn cũng có thể báo cáo người dùng bằng cách nhập `!report <người đó> <vấn đề>`, trong đó chỗ `<người đó>` là tên người dùng của người đang gây rắc rối cho bạn và `<vấn đề>` để ghi giải thích một cách ngắn gọn vấn đề của bạn. Nếu có khoảng trắng trong tên của người dùng đó, vui lòng thay thế chúng bằng dấu gạch dưới (`_`).
 
-Nếu bạn cảm thấy những nhận xét/hành vi quấy rối là hoàn toàn không phù hợp hoặc bạn là người dùng dưới độ tuổi trưởng thành, vui lòng gửi email đến [abuse@ppy.sh](mailto:abuse@ppy.sh) với càng nhiều thông tin càng tốt.
+Nếu bạn cảm thấy những nhận xét/hành vi quấy rối là hoàn toàn không phù hợp, không phải lần đầu tiên người dùng nói những lời không phù hợp hướng tới bạn, hoặc bạn là người dùng dưới độ tuổi trưởng thành, vui lòng gửi email đến [abuse@ppy.sh](mailto:abuse@ppy.sh) với càng nhiều thông tin càng tốt.
 
-### Trong một bài đăng công khai trên các diễn đàn của osu!
+### Trong một bài đăng công khai trên diễn đàn osu! {id=forums}
 
-[Báo cáo bài đăng](/wiki/Reporting_bad_behaviour#forum) cho [Nhóm kiểm duyệt toàn cầu](/wiki/People/Global_Moderation_Team) của chúng tôi càng sớm càng tốt.
+[Báo cáo bài đăng](/wiki/Reporting_bad_behaviour#forum) cho [Nhóm điều hành toàn cầu](/wiki/People/Global_Moderation_Team) của chúng tôi càng sớm càng tốt.
 
 Để làm như vậy, hãy nhấp vào nút `báo cáo bài đăng` ở góc trên bên phải của bài đăng trên diễn đàn.
 
-Ngoài ra, bạn cũng có thể nhấp vào tên người dùng của bất kỳ thành viên GMT nào trong danh sách trên trang wiki trên để đến hồ sơ của họ. Nếu bạn không biết nên chọn ai để báo cáo, [hãy sử dụng liên kết này](https://osu.ppy.sh/users/5999631).
+Nếu bài đăng không biến mất trong khoảng thời gian hợp lý, bạn cũng có thể nhấp vào tên người dùng của bất kỳ thành viên GMT nào trong danh sách trên trang wiki trên để đến hồ sơ của họ. Ngoài ra, bạn có thể sử dụng [liên kết này](https://osu.ppy.sh/groups/4) và nhấn vào những người dùng đang trực tuyến.
 
 Nhấp vào nút có hình phong bì ngay bên dưới lá cờ quốc gia của người dùng, thao tác này sẽ đưa bạn đến cuộc trò chuyện.
 
-Dán liên kết đến bài viết trên diễn đàn chứa nội dung gây vấn đề và cho GMT biết một chút về những gì đang xảy ra, họ sẽ xóa bài viết đó cho bạn ngay khi có thể.
+Dán liên kết đến bài viết trên diễn đàn chứa nội dung gây vấn đề và cho thành viên GMT biết một chút về những gì đang xảy ra, họ sẽ xóa bài viết đó cho bạn ngay khi có thể.
 
 Nếu bài viết vẫn chưa bị xóa trong một khoảng thời gian hợp lý, vui lòng gửi email đến [abuse@ppy.sh](mailto:abuse@ppy.sh) với càng nhiều thông tin càng tốt.
 
+### Bất kỳ nơi nào khác trên website osu! {id=other}
+
+Vui lòng tham khảo vấn đề liên quan trong bài viết [Báo cáo hành vi xấu](/wiki/Reporting_bad_behaviour). Nếu bạn không chắc chắn về cách báo cáo hành vi không phù hợp đang được đề cập, liên hệ [một thành viên của nhóm điều hành toàn cầu.](https://osu.ppy.sh/groups/4)
+
+Nếu bạn cảm thấy một người dùng nào đó đang có hành vi tiếp cận/lời nói không phù hợp hướng tới bạn, những lời nhận xét không phù hợp mang tính nghiêm trọng, hoặc bạn là người dùng dưới độ tuổi vị thành niên, vui lòng gửi đến [abuse@ppy.sh](mailto:abuse@ppy.sh) chứa càng nhiều thông tin càng tốt
+
 ### Trên máy chủ Discord công khai có liên quan đến osu!
 
-Chặn ngay người dùng bằng cách nhấp chuột phải vào tên người dùng của họ và chọn `chặn` xuất hiện trong danh sách thả xuống.
+Chặn ngay người dùng bằng cách nhấp chuột phải vào tên người dùng của họ và chọn `chặn` xuất hiện trong danh sách thả xuống. Lưu ý rằng người dùng có thể nhận ra bạn chặn họ — nếu bạn lo lắng điều này sẽ làm vấn đề tệ hơn ở nơi khác, bạn có thể chọn `Bỏ qua` khiến người dùng đó không thể tìm thấy bạn nếu bạn đã làm. Tham khảo [hướng dẫn bỏ qua người dùng của Discord](https://support.discord.com/hc/en-us/articles/28084948873623-How-to-Ignore-Users-on-Discord) để thêm thông tin. 
 
 Sau đó, hãy liên hệ ngay với quản trị viên của máy chủ bằng cách tìm ai đó ở đầu danh sách người dùng và cho họ biết điều gì đã xảy ra. Nếu bạn không thể tìm ra ai là quản trị viên, hãy tìm người có vương miện bên cạnh tên của họ - họ là chủ sở hữu máy chủ và chịu trách nhiệm về những gì xảy ra bên trong máy chủ đó.
 
@@ -55,7 +58,7 @@ Nếu hành vi lạm dụng này tiếp tục diễn ra và quản trị viên k
 
 Nếu bạn biết tài khoản osu! của người làm phiền bạn, vui lòng gửi email đến [abuse@ppy.sh](mailto:abuse@ppy.sh) kèm theo càng nhiều thông tin thì càng tốt và vụ việc sẽ được xem xét khi có thể. Lưu ý rằng chúng tôi không thể xử lý các nội dung trên các dịch vụ của bên thứ ba, vì vậy không có gì đảm bảo rằng chúng tôi sẽ hành động, nhưng chúng tôi sẽ lưu lại mọi ghi chú trong hồ sơ.
 
-### Trên Twitter được liên kết với tài khoản osu!
+### Trên Twitter được liên kết với tài khoản osu! {id=twitter}
 
 Nhấp vào ba dấu chấm ở trên cùng bên phải của tweet và nhấp vào 'Báo cáo tweet'. Hãy đọc lời nhắc kèm theo một cách cẩn thận và làm theo chúng. Bạn cũng có thể đọc [hướng dẫn của Twitter về cách báo cáo hành vi lạm dụng](https://help.x.com/en/safety-and-security/report-abusive-behavior) để biết thêm thông tin về quá trình này.
 
@@ -65,21 +68,25 @@ Xin lưu ý rằng người đó sẽ biết bạn chặn họ nếu họ kiểm
 
 Nếu bạn biết tài khoản osu! của người làm phiền bạn, vui lòng gửi email đến [abuse@ppy.sh](mailto:abuse@ppy.sh) kèm theo càng nhiều thông tin thì càng tốt và vụ việc sẽ được xem xét khi có thể. Lưu ý rằng chúng tôi không thể xử lý các nội dung trên các dịch vụ của bên thứ ba, vì vậy không có gì đảm bảo rằng chúng tôi sẽ hành động, nhưng chúng tôi sẽ lưu lại mọi ghi chú trong hồ sơ.
 
-## Một thành viên trong các nhóm tình nguyện (NAT, GMT) đang tiếp cận/nói chuyện/cư xử với tôi không đúng chuẩn mực!
+## Một thành viên trong các nhóm tình nguyện (NAT, GMT) đang tiếp cận/nói chuyện/cư xử với tôi không đúng chuẩn mực! {id=volunteer}
 
-Gửi email đến [abuse@ppy.sh](mailto:abuse@ppy.sh) **ngay lập tức** với càng nhiều thông tin càng tốt. Điều này bao gồm ảnh chụp màn hình, nhật ký trò chuyện, cơ bản là bất kỳ thứ gì bạn có thể đính kèm vào email.
+Gửi email đến [abuse@ppy.sh](mailto:abuse@ppy.sh) **ngay lập tức** với càng nhiều thông tin càng tốt. Điều này bao gồm ảnh chụp màn hình, nhật ký trò chuyện, và cơ bản là bất kỳ thứ gì khác bạn có thể đính kèm vào email.
 
 Nếu bất kỳ điều gì bạn muốn đính kèm khiến bạn cảm thấy xấu hổ, vui lòng che khuất nó đi.
 
 Chúng tôi sẽ xem xét vấn đề càng sớm càng tốt.
 
-## Ai đó tôi biết đang bị lạm dụng bởi một thành viên trong nhóm tình nguyện (NAT, GMT) nhưng quá sợ hãi để lên tiếng!
+## Ai đó tôi biết đang bị lạm dụng bởi một thành viên trong nhóm tình nguyện (NAT, GMT) nhưng quá sợ hãi để lên tiếng! {id=friend-cannot-report}
 
 Gửi email đến [abuse@ppy.sh](mailto:abuse@ppy.sh) với tất cả thông tin bạn biết và càng nhiều bằng chứng càng tốt.
 
 Nếu bạn không có bằng chứng nhưng chỉ có câu chuyện hoặc tin đồn mà bạn tin là đủ quan trọng để thực hiện, vui lòng gửi bất kỳ email nào đến cho chúng tôi. Chúng tôi rất nghiêm túc với những khiếu nại như thế này và sẽ xem xét kỹ lưỡng mọi báo cáo.
 
-## Email của tôi đã bị bỏ qua!
+## Tôi nghĩ tôi đã cư xử không đúng mực với ai đó và tôi muốn thừa nhận {id=own-misconduct}
+
+Gửi email đến [accounts@ppy.sh](mailto:accounts@ppy.sh) và mô tả chi tiết các hành vi mà bạn nghĩ có thể bị coi là không đúng chuẩn mực, kèm theo càng nhiều ảnh chụp màn hình và lịch sử trò chuyện càng tốt nếu bạn có thể, và giải thích cho chúng tôi bối cảnh tại sao hành vi đó có thể bị coi là không đúng chuẩn mực nếu nó không rõ ràng ngay lập tức.
+
+## Email của tôi đã bị bỏ qua! {id=ignored}
 
 Nếu bạn không nhận được phản hồi cho email của mình sau vài tuần, vui lòng gửi email tiếp theo về vụ việc.
 
